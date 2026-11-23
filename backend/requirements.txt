@@ -1,0 +1,13 @@
+-c constraints.txt
+fastapi==0.165.0
+uvicorn==0.54.0
+sqlalchemy==2.1.9
+psycopg[binary]==3.3.9
+pydantic-settings==2.16.3
+pydantic[email]==2.14.4
+pwdlib[argon2]==0.4.2
+pyjwt==2.15.1
+google-genai==3.6.1
+alembic==1.20.1
+nh3==0.3.8
+httpx==0.28.1

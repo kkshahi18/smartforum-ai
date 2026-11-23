@@ -1,0 +1,28 @@
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+# Python
+.venv/
+__pycache__/
+*.pyc
+# React
+node_modules/
+dist/
+.pytest_cache/
+.ruff_cache/
+*.tsbuildinfo
+qa.env
+compose.qa.yaml
+*.dump
+# Database and backups
+*.db
+*.sqlite3
+*.dump
+backups/
+
+# Private keys
+*.pem
+*.key
